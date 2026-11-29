@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Connecting TikTok — Albir Publisher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><h1>Albir Publisher</h1><p>Connecting your TikTok account… · جارٍ ربط حساب تيك توك…</p></div></header>
+<main class="wrap"><section class="card en">
+<p id="msg">Returning to Albir Publisher on this computer…</p>
+<p class="meta">Albir Publisher runs on the platform's office computer. This page only passes TikTok's one-time authorization code back to it; nothing is stored here.</p>
+</section></main>
+<script>
+  // يمرّر كود الموافقة (لمرة واحدة) إلى الأداة على جهاز المنصة — لا يُحفظ شيء هنا
+  var q = window.location.search;
+  if (q && q.indexOf('state=') !== -1) {
+    window.location.replace('http://127.0.0.1:8090/tiktok/callback' + q);
+  } else {
+    document.getElementById('msg').textContent = 'Nothing to do here. · لا يوجد طلب ربط.';
+  }
+</script>
+</body>
+</html>
