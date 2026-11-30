@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#035B39" />
+    <link rel="icon" href="/panel/icon.png" />
+    <title>لوحة منصة البر</title>
+    <script>
+      // المظهر قبل الرسم (بدون وميض): المحفوظ، وإلا مظهر الجهاز
+      try {
+        const t = localStorage.getItem('theme')
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/panel/assets/index-Bmj-nZWJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/panel/assets/index-DsO7m72Z.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
